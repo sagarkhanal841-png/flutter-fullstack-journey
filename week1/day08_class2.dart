@@ -22,10 +22,10 @@ void main() {
     Note(title: "Learn Backend", content: "Study APIs"),
   ];
 
-  var pendingNotes = notes
-      .where((note) => note.isDone == false)
+  var pendingTitles = notes
+      .where((note) => !note.isDone)
       .map((note) => note.title)
       .toList();
 
-  print(pendingNotes);
+  print(pendingTitles);
 }
